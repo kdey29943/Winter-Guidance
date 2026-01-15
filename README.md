@@ -28,7 +28,7 @@ Follow these steps to set up the project locally on your machine:
 Ensure you have a modern web browser installed (Chrome, Firefox, or Edge). If you want to contribute, ensure you have Git installed.
 2. Installation
 Clone the repository using the following command:
-git clone [https://github.com/dipanr705-12/Winter-guidence.git](https://github.com/dipanr705-12/Winter-guidence.git)
+git clone [https://github.com/kdey29943/Winter-guidence.git](https://github.com/kdey29943/Winter-guidence.git)
 
 3. Running the Project
  * Navigate into the project folder:
@@ -41,5 +41,5 @@ git clone [https://github.com/dipanr705-12/Winter-guidence.git](https://github.c
 Distributed under the MIT License.
 👤 Contact
 kanchan GitHub: @kdey29943
-Project Link: https://github.com/dipanr705-12/Winter-guidence
+Project Link: https://github.com/kdey29943/Winter-guidence
 If you liked this project, feel free to leave a ⭐!
